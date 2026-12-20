@@ -67,6 +67,10 @@ subtitle = ""
 
 +++
 
++ Our work “5/9-Magnetization Plateau and Possible Spin Supersolidity in YCu<sub>3</sub>(OD)<sub>7−x</sub>Br<sub>2+x</sub> under Magnetic Fields up to 120 T” is published in [**Phys. Rev. Lett. 137, 256505**](https://doi.org/10.1103/ht2w-t8sz), 15-Dec-2026, and also highlighted as a PRL Editors' Suggestion.
+
++ Our work “Giant magnetocaloric effect in a high-spin Shastry–Sutherland dipolar magnet” is published in [**PNAS 123**, **e2603196123 (2026)**](https://doi.org/10.1073/pnas.2603196123), 8-Dec-2026.
+
 + Our work “Measuring universal magnetocaloric scaling functions near quantum critical point” is published in [**Reports on Progress in Physics 89**, **098003 (2026)**](https://doi.org/10.1088/1361-6633/ae9cdc), 9-Sep-2026.
 
 + Our work “Universally diverging Grüneisen ratio of holographic quantum criticality” is published in [**Reports on Progress in Physics 89**, **098001 (2026)**](https://doi.org/10.1088/1361-6633/ae9b43), 1-Sep-2026.
